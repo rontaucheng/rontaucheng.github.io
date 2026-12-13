@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rotate the permutahedron of order four and explore one of its square faces.">
+  <title>A permutahedron · Ronnie Cheng</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" crossorigin type="font/woff" href="assets/fonts/CormorantGaramond_400Regular.woff">
+  <link rel="preload" as="font" crossorigin type="font/woff" href="assets/fonts/DMSans_400Regular.woff">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js"></script>
+  <link rel="stylesheet" href="assets/figure.css">
+  <script defer src="assets/permutohedron.js"></script>
+</head>
+<body class="example">
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar-inner">
+      <div class="identity"><a class="signature" href="index.html">JungTao (Ronnie) Cheng <span lang="zh-Hant">鄭容濤</span></a></div>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="index.html#research">Research</a>
+        <a href="index.html#talks">Talks</a>
+        <a href="index.html#teaching">Teaching</a>
+        <a href="index.html#background">Background</a>
+        <a href="permutohedron.html" aria-current="page">A permutahedron</a>
+      </nav>
+      <div class="tools">
+        <button class="theme" aria-label="Dark mode" aria-pressed="false" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="moon"><path d="M20.7 14.4A9 9 0 0 1 9.6 3.3 9 9 0 1 0 20.7 14.4Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+        <button class="menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="navigation" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="bar"><path d="M3 8h18m-18 8h18"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="cross"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="wrap">
+    <h1>A permutahedron</h1>
+    <p>The convex hull of the 24 permutations of (1, 2, 3, 4) is a three-dimensional polytope in ℝ<sup>4</sup>. All its vertices lie in the hyperplane where the coordinates sum to 10.</p>
+    <div class="illustration">
+      <figure>
+        <svg id="polytope" viewBox="-276 -203 552 406" role="img" aria-labelledby="poly-title poly-info">
+          <title id="poly-title">The permutahedron of order four</title>
+          <desc id="poly-info">The convex hull of the 24 permutations of (1, 2, 3, 4), projected into the plane. Drag or use the arrow keys to turn the solid. Home restores the original view.</desc>
+          <defs>
+              <pattern id="h0" patternUnits="userSpaceOnUse" width="4.7" height="4.7" patternTransform="rotate(36)"><path d="M1 0v4.7" stroke="var(--hatch)" stroke-width="0.7"/></pattern>
+              <pattern id="h1" patternUnits="userSpaceOnUse" width="3.9" height="3.9" patternTransform="rotate(36)"><path d="M1 0v3.9" stroke="var(--hatch)" stroke-width="0.8"/></pattern>
+              <pattern id="h2" patternUnits="userSpaceOnUse" width="3.4" height="3.4" patternTransform="rotate(-34)"><path d="M1 0v3.4" stroke="var(--hatch)" stroke-width="0.91"/></pattern>
+              <pattern id="h3" patternUnits="userSpaceOnUse" width="3.2" height="3.2" patternTransform="rotate(-34)"><path d="M1 0v3.2" stroke="var(--hatch)" stroke-width="1.1"/></pattern>
+              <pattern id="h4" patternUnits="userSpaceOnUse" width="5.4" height="5.4" patternTransform="rotate(36)"><path d="M1 0v5.4" stroke="var(--hatch)" stroke-width="0.77"/></pattern>
+          </defs>
+          <g id="solid"><g class="rulers"><path d="M-264.68,-34.79L264.68,34.79"/><path class="tick" d="M-267.68,-34.79L-261.68,-34.79M-264.68,-37.79L-264.68,-31.79"/><path class="tick" d="M261.68,34.79L267.68,34.79M264.68,31.79L264.68,37.79"/><path d="M-108,178.59L108,-178.59"/><path class="tick" d="M-111,178.59L-105,178.59M-108,175.59L-108,181.59"/><path class="tick" d="M105,-178.59L111,-178.59M108,-181.59L108,-175.59"/><path d="M0,195L0,-195"/><path class="tick" d="M-3,195L3,195M0,192L0,198"/><path class="tick" d="M-3,-195L3,-195M0,-198L0,-192"/></g><polygon points="124.02,52.63 144.37,85.33 164.72,-14.68 144.37,-47.37" fill="var(--face)" opacity="0.53"/><polygon points="124.02,52.63 144.37,85.33 164.72,-14.68 144.37,-47.37" fill="url(#h3)" opacity="0.82"/><polygon points="124.02,52.63 144.37,85.33 164.72,-14.68 144.37,-47.37" fill="url(#h4)" opacity="0.37"/><polygon points="-112.89,57.82 -40.7,133.66 31.48,76.8 -40.7,0.96" fill="var(--face)" opacity="0.31"/><polygon points="-112.89,57.82 -40.7,133.66 31.48,76.8 -40.7,0.96" fill="url(#h1)" opacity="0.58"/><polygon points="-72.19,-142.19 -20.35,-99.05 72.19,-123.21 20.35,-166.35" fill="var(--face)" opacity="0.06"/><polygon points="-72.19,-142.19 -20.35,-99.05 72.19,-123.21 20.35,-166.35" fill="url(#h0)" opacity="0.32"/><polygon points="-112.89,57.82 -164.72,14.68 -144.37,47.37 -72.19,123.21 -20.35,166.35 -40.7,133.66" fill="var(--face)" opacity="0.32"/><polygon points="-112.89,57.82 -164.72,14.68 -144.37,47.37 -72.19,123.21 -20.35,166.35 -40.7,133.66" fill="url(#h1)" opacity="0.6"/><polygon points="-144.37,-85.33 -164.72,14.68 -112.89,57.82 -40.7,0.96 -20.35,-99.05 -72.19,-142.19" fill="var(--face)" opacity="0.06"/><polygon points="-144.37,-85.33 -164.72,14.68 -112.89,57.82 -40.7,0.96 -20.35,-99.05 -72.19,-142.19" fill="url(#h0)" opacity="0.32"/><polygon points="-20.35,-99.05 -40.7,0.96 31.48,76.8 124.02,52.63 144.37,-47.37 72.19,-123.21" fill="var(--face)" opacity="0.27"/><polygon points="-20.35,-99.05 -40.7,0.96 31.48,76.8 124.02,52.63 144.37,-47.37 72.19,-123.21" fill="url(#h1)" opacity="0.54"/><polygon points="31.48,76.8 -40.7,133.66 -20.35,166.35 72.19,142.19 144.37,85.33 124.02,52.63" fill="var(--face)" opacity="0.61"/><polygon points="31.48,76.8 -40.7,133.66 -20.35,166.35 72.19,142.19 144.37,85.33 124.02,52.63" fill="url(#h3)" opacity="0.9"/><polygon points="31.48,76.8 -40.7,133.66 -20.35,166.35 72.19,142.19 144.37,85.33 124.02,52.63" fill="url(#h4)" opacity="0.7"/><polygon points="-112.89,57.82 -40.7,133.66 31.48,76.8 -40.7,0.96" fill="var(--gold)" opacity="0.83"/><g class="far"><path d="M-144.37,47.37L-124.02,-52.63M-72.19,123.21L20.35,99.05M-144.37,-85.33L-124.02,-52.63M-124.02,-52.63L-31.48,-76.8M20.35,99.05L72.19,142.19M20.35,99.05L40.7,-0.96M-31.48,-76.8L40.7,-0.96M-31.48,-76.8L40.7,-133.66M40.7,-0.96L112.89,-57.82M20.35,-166.35L40.7,-133.66M40.7,-133.66L112.89,-57.82M112.89,-57.82L164.72,-14.68"/><circle cx="-124.02" cy="-52.63" r="2.7"/><circle cx="20.35" cy="99.05" r="2.7"/><circle cx="-31.48" cy="-76.8" r="2.7"/><circle cx="40.7" cy="-0.96" r="2.7"/><circle cx="40.7" cy="-133.66" r="2.7"/><circle cx="112.89" cy="-57.82" r="2.7"/></g><g class="near"><path d="M-164.72,14.68L-144.37,47.37M-164.72,14.68L-112.89,57.82M-164.72,14.68L-144.37,-85.33M-144.37,47.37L-72.19,123.21M-112.89,57.82L-40.7,133.66M-112.89,57.82L-40.7,0.96M-72.19,123.21L-20.35,166.35M-40.7,133.66L-20.35,166.35M-40.7,133.66L31.48,76.8M-20.35,166.35L72.19,142.19M-144.37,-85.33L-72.19,-142.19M-40.7,0.96L31.48,76.8M-40.7,0.96L-20.35,-99.05M31.48,76.8L124.02,52.63M72.19,142.19L144.37,85.33M-72.19,-142.19L-20.35,-99.05M-72.19,-142.19L20.35,-166.35M-20.35,-99.05L72.19,-123.21M124.02,52.63L144.37,85.33M124.02,52.63L144.37,-47.37M144.37,85.33L164.72,-14.68M20.35,-166.35L72.19,-123.21M72.19,-123.21L144.37,-47.37M144.37,-47.37L164.72,-14.68"/><circle cx="-164.72" cy="14.68" r="3.9"/><circle cx="-144.37" cy="47.37" r="3.9"/><circle cx="-112.89" cy="57.82" r="3.9"/><circle cx="-72.19" cy="123.21" r="3.9"/><circle cx="-40.7" cy="133.66" r="3.9"/><circle cx="-20.35" cy="166.35" r="3.9"/><circle cx="-144.37" cy="-85.33" r="3.9"/><circle cx="-40.7" cy="0.96" r="3.9"/><circle cx="31.48" cy="76.8" r="3.9"/><circle cx="72.19" cy="142.19" r="3.9"/><circle cx="-72.19" cy="-142.19" r="3.9"/><circle cx="-20.35" cy="-99.05" r="3.9"/><circle cx="124.02" cy="52.63" r="3.9"/><circle cx="144.37" cy="85.33" r="3.9"/><circle cx="20.35" cy="-166.35" r="3.9"/><circle cx="72.19" cy="-123.21" r="3.9"/><circle cx="144.37" cy="-47.37" r="3.9"/><circle cx="164.72" cy="-14.68" r="3.9"/></g><g class="selected"><polygon points="-112.89,57.82 -40.7,133.66 31.48,76.8 -40.7,0.96" fill="none" stroke-width="2.6"/><circle cx="-112.89" cy="57.82" r="4.8"/><circle cx="-40.7" cy="133.66" r="4.8"/><circle cx="31.48" cy="76.8" r="4.8"/><circle cx="-40.7" cy="0.96" r="4.8"/></g><g class="labels"><path d="M-149.37,-90.33L-164.37,-109.33"/><text x="-170.37" y="-104.83" text-anchor="end">(2, 1, 3, 4)</text><path d="M-149.37,52.37L-164.37,71.37"/><text x="-170.37" y="75.87" text-anchor="end">(1, 2, 4, 3)</text><path d="M149.37,-52.37L164.37,-71.37"/><text x="170.37" y="-66.87" text-anchor="start">(4, 3, 1, 2)</text><path d="M149.37,90.33L164.37,109.33"/><text x="170.37" y="113.83" text-anchor="start">(3, 4, 2, 1)</text></g></g>
+        </svg>
+        <figcaption>
+          <button id="explain" aria-controls="facet" aria-expanded="true" title="Close explanation" hidden><span class="caption">A square face</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="info"><circle cx="12" cy="12" r="9.15"/><path d="M12 11.2v5"/><circle cx="12" cy="7.7" r=".45"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="cross"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+          <noscript><span class="caption">The permutahedron <span class="math">Π<sub>4</sub></span></span></noscript>
+          <span class="rotation" hidden>
+            <button type="button" id="rotate" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="orbit"><path d="M9 5.3C5 5.9 1.8 8 1.8 11S6 17 12 17s10.2-2.5 10.2-5.8c0-2.5-2.7-4.8-6.2-5.7M9 13.3l3.7 3.6L9 20.6"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pause"><path stroke-width="3" d="M8 5v14m8-14v14"/></svg><span>Rotate</span></button>
+            <button type="button" id="reset" title="Reset view" aria-label="Reset view" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3.6 4.6v5h5M4 9a8.3 8.3 0 1 1 .4 7"/></svg></button>
+          </span>
+        </figcaption>
+      </figure>
+      <aside id="facet" aria-label="A square face of the permutahedron">
+        <h2>A square face</h2>
+        <p>Each vertex is a permutation of (1, 2, 3, 4). The yellow face is given by the equation
+          <span class="formula"><i>x</i><sub>1</sub> + <i>x</i><sub>3</sub> = 3</span>,
+          where the first and third coordinates are 1 and 2, in either order.
+          The other two coordinates can also be exchanged, giving the four vertices of the square.</p>
+        <button type="button" id="close-note" aria-label="Close explanation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="cross"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
